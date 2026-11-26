@@ -26,7 +26,9 @@
       "date": "2023",
       "endDate": "",
       "score": "",
-      "courses": ["Thesis title: Measurement of the growth rate of structures with Type Ia Supernovae of the ZTF photometric survey."]
+      "courses": [
+        "Thesis title: Measurement of the growth rate of structures with Type Ia Supernovae of the ZTF photometric survey."
+      ]
     },
     {
       "institution": "Université Grenoble-Alpes",
@@ -53,21 +55,11 @@
   ],
   "research_experience": [
     {
-      "institution": "University of Oxford",
-      "position": "Marie Skłodowska-Curie Actions Postdoctoral Fellow",
-      "url": "",
-      "startDate": "Nov. 2023",
-      "endDate": "Oct. 2026",
-      "summary": "Supervisor: Prof. Maria Vincenzi.",
-      "location": "Oxford, Oxfordshire, UK",
-      "highlights": []
-    },
-    {
       "institution": "Duke University",
       "position": "Post-doctoral Associate",
       "url": "",
       "startDate": "Nov. 2023",
-      "endDate": "Oct. 2026",
+      "endDate": "",
       "summary": "Supervisor: Prof. Dan Scolnic. Subjects: Cosmology with low-z SNe Ia, peculiar velocities, survey simulation, data analysis.",
       "location": "Durham, NC, USA",
       "highlights": []
@@ -90,7 +82,9 @@
       "location": "Marseille, France",
       "startDate": "Sept. 2020",
       "endDate": "June 2023",
-      "highlights": ["64h / year. Bachelor's lectures in basic physics: Electricity, Optics, Thermodynamics"]
+      "highlights": [
+        "64h / year. Bachelor's lectures in basic physics: Electricity, Optics, Thermodynamics"
+      ]
     },
     {
       "course": "Calculus tutoring",
@@ -98,27 +92,35 @@
       "location": "Montpellier, France",
       "startDate": "Oct. 2017",
       "endDate": "Dec. 2017",
-      "highlights": ["Tutoring for first-year college students."]
+      "highlights": [
+        "Tutoring for first-year college students."
+      ]
     },
     {
       "course": "Math tutoring",
       "startDate": "Sept. 2016",
       "endDate": "June 2018",
-      "highlights": ["Independant tutoring for middle-school and high-school students."]
+      "highlights": [
+        "Independant tutoring for middle-school and high-school students."
+      ]
     },
     {
       "course": "Graduate student project supervision",
       "institution": "Duke University",
       "startDate": "Sept. 2024",
       "endDate": "June 2025",
-      "highlights": ["Subject: Estimation of the velocity power spectrum in a N-body simulation."],
+      "highlights": [
+        "Subject: Estimation of the velocity power spectrum in a N-body simulation."
+      ],
       "subsection": "Student Mentoring"
     },
     {
       "course": "PhD student Mentoring",
       "institution": "Duke University",
       "startDate": "Nov. 2023",
-      "highlights": ["Maria Acevedo — Subject: Cosmology with the DEBASS survey."],
+      "highlights": [
+        "Maria Acevedo — Subject: Cosmology with the DEBASS survey."
+      ],
       "subsection": "Student Mentoring"
     }
   ],
@@ -222,19 +224,33 @@
       "name": "Programming Languages",
       "level": "",
       "icon": "fa-solid fa-code",
-      "keywords": ["Python (Expert)", "C/C++ (Novice)", "HTML/CSS (Novice)"]
+      "keywords": [
+        "Python (Expert)",
+        "C/C++ (Novice)",
+        "HTML/CSS (Novice)"
+      ]
     },
     {
       "name": "Cosmology software and library",
       "level": "",
       "icon": "fa-regular fa-star",
-      "keywords": ["SNANA", "SNCosmo", "CAMB", "Class"]
+      "keywords": [
+        "SNANA",
+        "SNCosmo",
+        "CAMB",
+        "Class"
+      ]
     },
     {
       "name": "Python library",
       "level": "",
       "icon": "fa-brands fa-python",
-      "keywords": ["numpy", "numba", "dask", "jax"]
+      "keywords": [
+        "numpy",
+        "numba",
+        "dask",
+        "jax"
+      ]
     }
   ],
   "languages": [
