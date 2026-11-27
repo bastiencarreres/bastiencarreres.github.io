@@ -63,7 +63,7 @@ ninja.data = [{
         title: 'email',
         section: 'Socials',
         handler: () => {
-          window.open("mailto:%62%61%73%74%69%65%6E.%63%61%72%72%65%72%65%73@%64%75%6B%65.%65%64%75", "_blank");
+          window.open("mailto:%62%61%73%74%69%65%6E.%63%61%72%72%65%72%65%73@%70%68%79%73%69%63%73.%6F%78.%61%63.%75%6B", "_blank");
         },
       },{
         id: 'social-orcid',
