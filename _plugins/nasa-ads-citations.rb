@@ -41,7 +41,7 @@ module Jekyll
       bibcode = context[@bibcode.strip] || @bibcode.strip
 
       # Get the secret NASA ADS API token from the environment
-      token = ENV['NASA_ADS_TOKEN']
+      token = ENV['NASA_ADS_TOKEN'] || ENV['ADS_API_TOKEN']
 
       # If the token is not set, stop and show an error
       unless token

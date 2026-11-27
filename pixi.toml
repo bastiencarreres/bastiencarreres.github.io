@@ -17,7 +17,6 @@ make = "*"
 nbconvert = "*"
 ipython = "*"
 pyyaml = "*"
-scholarly = "*"
 requests = "*"
 pytest = "*"
 

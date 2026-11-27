@@ -9,15 +9,15 @@ profile:
   image: prof_pic.webp
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>Physics Building</p>
-    <p>Duke University</p>
-    <p>Durham, NC, USA</p>
+    <p>Department of Physics</p>
+    <p>University of Oxford</p>
+    <p>Oxford, UK</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: false # includes social icons at the bottom of the page
 ---
 
-I am a Postdoctoral Associate in the [Cosmology group at Duke University](https://physics.duke.edu/research/astrophysics), working on the measurement of the growth rate of structures with type Ia supernovae.
+I am a Marie Skłodowska-Curie Actions Postdoctoral Fellow in the [Department of Physics at the University of Oxford](https://www.physics.ox.ac.uk/), working on the measurement of the growth rate of structures with type Ia supernovae.
 {: .about-lead}
 
 My research focuses on understanding the acceleration of the expansion of the Universe and the nature of dark energy. I use type Ia supernovae in the nearby Universe to measure distances and infer the peculiar velocity field of their host galaxies. This field is linked to the growth of structures, and allows us to test the standard model of cosmology and general relativity.

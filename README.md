@@ -12,7 +12,7 @@ pixi run build      # build into _site/
 pixi run test       # run bin/tests Python test suite
 ```
 
-## Aknowledgment
+## Acknowledgment
 
 Based on **al-folio** theme available on this [repo](https://github.com/alshedivat/al-folio)
 
